@@ -12,95 +12,96 @@ To analyse reference images and generate similar images using AI image-generatio
 
 - Gemini
 
-## IMAGE 1: WINDING COUNTRY ROAD AT SUNRISE
+## IMAGE 1: LONELY ROAD THROUGH THE GREEN VALLEY
 
 ### Reference Image
 
-<img width="700" height="463" alt="734916289-be31465e-83b9-457a-83a3-6ddbcfaafc3c" src="https://github.com/user-attachments/assets/fec8140c-8e67-4a61-b54d-17ef43fc8c50" />
+<img width="642" height="350" alt="aerial-view-of-winding-road-through-lush-green-valley-with-steep-cliffs-on-either-side-on-a-misty-day-free-photo" src="https://github.com/user-attachments/assets/9ef0404b-3763-44ea-9895-3dd5d019da37" />
 
 
 ### 1. Basic Prompt
 
 ```text
-Generate a winding country road through hills with trees during sunrise.
+Generate a lonely road through the green valley with beautiful morning sun rise
 ```
 
-<img width="1344" height="756" alt="734918100-868ef11c-c350-4ad7-a4e1-c94ff24d2f9d" src="https://github.com/user-attachments/assets/02a94ec9-5867-4ebc-8b9b-13085a022b49" />
+<img width="1350" height="736" alt="c8063b1d-33b8-44a2-93de-0c7952f894da" src="https://github.com/user-attachments/assets/99b4d855-2e89-45d6-948e-683d131ca11e" />
+
 
 
 
 ### 2. Refined Prompt
 
 ```text
-Create a winding asphalt road through rolling countryside,
-with a large tree on the right, smaller trees along the road,
-golden sunlight, cloudy skies, and a peaceful sunrise atmosphere.
+A serene, winding country road stretching through a lush green valley, surrounded by towering trees and majestic rolling hills, with soft golden sunlight filtering through the morning mist, creating a peaceful, dreamy atmosphere.
 ```
 
-<img width="1344" height="756" alt="734919093-b06ba528-a80c-4ebb-ac98-6d2578a60e10" src="https://github.com/user-attachments/assets/bf9f7358-6eb5-4daf-b579-e6f9771c4efb" />
+
+<img width="1344" height="756" alt="87b6715a-7ca2-457a-a605-55722d81e8c0" src="https://github.com/user-attachments/assets/47a5f3d7-f4de-4d44-b1cb-073a5dca893d" />
+
 
 
 
 ### 3. Final Prompt
 
 ```text
-Recreate the reference composition of a winding S-shaped country
-road through rolling hills at sunrise.
-
-Include a large tree on the right, smaller roadside trees,
-golden dry grass, wet reflective asphalt, dramatic dark clouds,
-and warm golden sunbeams.
-
-Use cinematic landscape photography, realistic details,
-natural colours, and a 16:9 composition.
+Recreate a peaceful, lonely country road winding through a lush green valley at sunrise.
+Include a narrow winding road surrounded by dense green trees, rolling hills on both sides, distant mist-covered mountains, fresh grass, and soft morning fog.
+Add warm golden sunbeams filtering through the trees, creating a beautiful contrast of light and shadows.Use cinematic landscape photography, photorealistic details, natural vibrant colours, atmospheric lighting, and a peaceful countryside mood.
+Aspect ratio: 16:9 (wide landscape).
 ```
 
-<img width="1344" height="756" alt="734921269-b53c82fa-849a-4152-8670-ceacea4eef4b" src="https://github.com/user-attachments/assets/a3fcaaa5-8b43-40d0-811c-3ed2b38bbad8" />
+<img width="1344" height="756" alt="0481bf2e-af37-46a8-8048-f8c105ba74e7" src="https://github.com/user-attachments/assets/d7a95d69-ac2e-48e3-9b24-1cdbc9d3eb5b" />
 
 
 
-## IMAGE 2: EMPTY CITY STREET AT NIGHT
+
+## IMAGE 2: A SOLITARY PATH BENEATH THE BLUE SKY
 
 ### Reference Image
 
-<img width="1024" height="1024" alt="734922198-9aefd371-a7f3-4373-91b3-a22611b66db9" src="https://github.com/user-attachments/assets/b56470c3-c60e-412e-9b2c-ddf46eebbae2" />
+<img width="512" height="512" alt="sunny-pathway-stroll-stockcake" src="https://github.com/user-attachments/assets/962d15df-0938-4e3c-ac48-68c5089587cc" />
 
 
 ### 1. Basic Prompt
 
 ```text
-Generate an empty city street at night with buildings and streetlights.
+Generate a solitary path beneath the blue sky with animals and trees
 ```
-<img width="1344" height="756" alt="734922402-bcda639a-bb70-4da2-9ec6-a917d0ef045a" src="https://github.com/user-attachments/assets/f6325a57-9f6e-4208-acfd-e83789d20ff2" />
+<img width="1344" height="756" alt="16f70ac1-4893-480a-a04e-8f559da1ea5f" src="https://github.com/user-attachments/assets/d52e2ade-7e4a-4d85-844d-79dfe6fd297a" />
+
 
 
 
 ### 2. Refined Prompt
 
 ```text
-Create a cinematic urban street at night with old buildings,
-streetlights, a red traffic signal, parked cars, and a wet road
-reflecting blue and teal lights.
+
+A solitary winding path stretching peacefully through lush green meadows beneath a vast, brilliant blue sky, 
+surrounded by gentle rolling hills and distant trees, illuminated by soft golden sunlight, with breathtaking natural beauty,
+ photorealistic details, cinematic composition, and a serene, tranquil atmosphere.
+
+
 ```
-<img width="1344" height="756" alt="734922953-a88ed259-a32e-49a9-a494-4d93ade5edb9" src="https://github.com/user-attachments/assets/a1cbff20-33b2-43f8-b57b-a06c43341714" />
+<img width="1344" height="756" alt="340bdd59-ed50-4b2d-aae2-e10958f0af5f" src="https://github.com/user-attachments/assets/5f8d5e45-cb5d-4588-bf75-e48affcdbc9c" />
+
 
 
 
 ### 3. Final Prompt
 
 ```text
-Recreate the reference composition of a quiet urban street at night.
+Recreate a striking landscape featuring a narrow stone pathway crossing a vast, open coastal plateau beneath a brilliant blue sky.
 
-Include old brick and plaster buildings, glowing street lamps,
-a red traffic signal, a pedestrian on the left, cars on the right,
-bare tree branches, and overhead power lines.
+Include rugged rocky terrain, dry golden grass, scattered wild shrubs, distant ocean cliffs, and a tiny lone tree standing beside the path.
 
-Add a damp reflective road, blue and teal night lighting,
-subtle mist, realistic textures, cinematic photography,
-and a 16:9 aspect ratio.
+Add dramatic white clouds, crisp midday sunlight, deep blue shadows, and a sense of vastness and solitude.
+
+Use a minimalist composition, natural earthy colours, ultra-realistic textures, wide-angle landscape photography, and a 16:9 aspect ratio.
 ```
 
-<img width="1344" height="756" alt="734924083-d7967041-7702-4c2e-a722-7f836206f021" src="https://github.com/user-attachments/assets/94487f65-8d0a-4986-83ba-06059a25c6c2" />
+<img width="1344" height="756" alt="d04d1a0b-7aa2-4ad7-9c51-5d44b705cdee" src="https://github.com/user-attachments/assets/29297715-f2cf-451e-b75a-406ccf4e4bd3" />
+
 
 
 
